@@ -544,7 +544,7 @@
           <h2 class="section-title fade-up">Tres pasos para dominar<br /><span class="gradient-text">tu inventario</span></h2>
           <p class="fade-up" style="color:var(--clr-text-muted);font-size:0.95rem;margin-bottom:2.5rem;">Implementación rápida, curva de aprendizaje mínima y resultados visibles desde el primer día.</p>
           <!-- ✅ RUTA CORRECTA -->
-          <a href="views/auth/register.php" class="btn-neon fade-up" id="step-cta"><span><i class="bi bi-arrow-right-circle-fill"></i> Empieza Gratis Hoy</span></a>
+          <a href="../views/auth/register.php" class="btn-neon fade-up" id="step-cta"><span><i class="bi bi-arrow-right-circle-fill"></i> Empieza Gratis Hoy</span></a>
         </div>
         <div class="col-lg-7">
           <div class="step-item fade-up">
@@ -575,10 +575,10 @@
         <p class="cta-desc">Únete a más de 2,400 distribuidores de insumos que ya operan con AgroStock 360. Sin costos ocultos, sin contratos anuales.</p>
         <div class="d-flex flex-wrap justify-content-center gap-3">
           <!-- ✅ RUTAS CORRECTAS desde public/ -->
-          <a href="views/auth/register.php" class="btn-neon" style="font-size:1rem;padding:0.8rem 2.2rem;" id="cta-bottom-registro">
+          <a href="../views/auth/register.php" class="btn-neon" style="font-size:1rem;padding:0.8rem 2.2rem;" id="cta-bottom-registro">
             <span><i class="bi bi-person-plus-fill"></i> Crear Cuenta Gratis</span>
           </a>
-          <a href="views/auth/login.php" class="btn-outline-neon" style="font-size:1rem;padding:0.78rem 2.2rem;" id="cta-bottom-login">
+          <a href="../views/auth/login.php" class="btn-outline-neon" style="font-size:1rem;padding:0.78rem 2.2rem;" id="cta-bottom-login">
             <i class="bi bi-box-arrow-in-right"></i> Ya Tengo Cuenta
           </a>
         </div>

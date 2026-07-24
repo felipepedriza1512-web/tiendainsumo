@@ -48,7 +48,7 @@ class Usuario {
     }
 
     public function getUserByEmail($email) {
-        $query = "SELECT id_usuario as id, Usuario as full_name, email, password FROM usuarios WHERE email = ?";
+        $query = "SELECT id_usuario as id, Usuario as full_name, email, password, id_rol FROM usuarios WHERE email = ?";
         $stmt = $this->conn->prepare($query);
         if ($stmt) {
             $stmt->bind_param("s", $email);
